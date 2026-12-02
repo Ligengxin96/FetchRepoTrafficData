@@ -6,15 +6,15 @@ The `apis` branch project can expose the apis so that we can get our repo histor
 
 The `visualization` branch project is a frontend project that can make the repo traffic data visualization.
 
-## `2022-12-30` To `2026-11-30` FetchRepoTrafficData repo traffic data
+## `2022-12-30` To `2026-12-01` FetchRepoTrafficData repo traffic data
 
 Total views data: `{ count: 2155, uniques: 614 }`
 
-Total clones data: `{ count: 3869, uniques: 2646 }`
+Total clones data: `{ count: 3876, uniques: 2651 }`
 
 ## Latest fetch repo traffic data time
 
-Latest fetch repo traffic data time: `2026-12-01 14:45:12`
+Latest fetch repo traffic data time: `2026-12-02 20:28:34`
 
 ## To everyone
 
